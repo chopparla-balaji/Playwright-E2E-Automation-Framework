@@ -1,0 +1,21 @@
+{
+  "name": "lms-playwright-automation",
+  "version": "1.0.0",
+  "description": "End-to-end test automation framework for LMS application using Playwright &amp; JavaScript |  POM | Multi-role testing | Docker | GitHub Actions CI/CD | Allure Reports",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
