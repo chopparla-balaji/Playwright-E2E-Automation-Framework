@@ -1,4 +1,4 @@
-# LMS Playwright Automation
+# Playwright-E2E-Automation-Framework
 
 ![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat&logo=playwright&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
