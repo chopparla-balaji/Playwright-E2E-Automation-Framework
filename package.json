@@ -1,7 +1,7 @@
 {
-  "name": "lms-playwright-automation",
+  "name": "Playwright-E2E-Automation-Framework",
   "version": "1.0.0",
-  "description": "End-to-end test automation framework for LMS application using Playwright &amp; JavaScript |  POM | Multi-role testing | Docker | GitHub Actions CI/CD | Allure Reports",
+  "description": "End-to-end test automation framework for LMS application using Playwright & JavaScript |  POM",
   "main": "index.js",
   "scripts": {
     "test": "playwright test",

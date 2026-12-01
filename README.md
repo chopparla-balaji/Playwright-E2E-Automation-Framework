@@ -3,8 +3,6 @@
 ![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat&logo=playwright&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088F0?style=flat&logo=github-actions&logoColor=white)
 
 E2E test automation framework for LMS using Playwright & JavaScript with POM pattern.
 
@@ -35,7 +33,7 @@ src/
 ├── fixtures/
 │   └── page-fixtures.js    # Custom fixtures
 └── tests/
-    └── example.spec.js     # Tests
+    └── login.spec.js     # Tests
 ```
 
 ## Page Object
@@ -70,7 +68,7 @@ export { expect } from "@playwright/test"
 ## Test Example
 
 ```javascript
-// src/tests/example.spec.js
+// src/tests/login.spec.js
 import { test, expect } from "../fixtures/page-fixtures"
 import { baseUrl, userName, password } from "../config/config"
 import { loginPageTitle } from "../config/constants"
