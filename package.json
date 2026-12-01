@@ -1,7 +1,7 @@
 {
   "name": "Playwright-E2E-Automation-Framework",
   "version": "1.0.0",
-  "description": "End-to-end test automation framework for LMS application using Playwright & JavaScript |  POM",
+  "description": "End-to-end test automation framework using Playwright & JavaScript | Page Object Model | Cross-browser",
   "main": "index.js",
   "scripts": {
     "test": "playwright test",

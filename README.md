@@ -4,7 +4,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 
-E2E test automation framework for LMS using Playwright & JavaScript with POM pattern.
+End-to-end test automation framework using Playwright & JavaScript | Page Object Model | Cross-browser
 
 ## Setup
 
