@@ -92,3 +92,9 @@ test('should login successfully with valid credentials', async ({ page, loginPag
 - **timeout:** 50s | **actionTimeout:** 10s | **navigationTimeout:** 15s
 - **browsers:** Chromium, Firefox, WebKit
 - **reporter:** HTML
+
+## CI/CD
+
+This framework is configured for Jenkins pipeline execution. See the deployment configuration:
+
+**[Playwright-E2E-Automation-deployment](https://github.com/chopparla-balaji/Playwright-E2E-Automation-deployment)**
