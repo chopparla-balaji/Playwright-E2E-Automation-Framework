@@ -1,5 +1,6 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
+import { baseUrl } from "./src/config/config.js"
 
 /**
  * Read environment variables from file.
@@ -29,7 +30,7 @@ export default defineConfig({
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
-    baseURL: 'https://www.saucedemo.com/',
+    baseURL: baseUrl,
     /* Maximum time for each action */
     actionTimeout: 10000,
     /* Navigation timeout */
