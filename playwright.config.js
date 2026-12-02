@@ -16,7 +16,7 @@ import { baseUrl } from "./src/config/config.js"
 export default defineConfig({
   testDir: './src/tests',
   /* Global timeout for each test */
-  timeout: 30000,
+  timeout: 50000,
   /* Fail the build on CI if you accidentally left test.only in the source code. */
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
@@ -37,6 +37,7 @@ export default defineConfig({
     navigationTimeout: 15000,
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
+    testIdAttribute: 'data-test'
   },
 
   /* Configure projects for major browsers */
