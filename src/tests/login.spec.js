@@ -9,4 +9,5 @@ test('should login successfully with valid credentials', async ({ page, loginPag
   await loginPageLocators.userName.fill(userName)
   await loginPageLocators.password.fill(password)
   await loginPageLocators.loginButton.click()
+  await expect(page).toHaveURL(/inventory/)
 })

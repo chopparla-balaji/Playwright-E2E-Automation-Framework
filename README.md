@@ -6,6 +6,8 @@
 
 End-to-end test automation framework using Playwright & JavaScript | Page Object Model | Cross-browser
 
+Tests the [SauceDemo](https://www.saucedemo.com/) e-commerce demo application.
+
 ## Setup
 
 ```bash
@@ -57,7 +59,8 @@ import loginPage from "../pages/login-page"
 
 export const test = base.extend({
   loginPageLocators: async ({ page }, use) => {
-    await use(loginPage(page))
+    const locators = loginPage(page)
+    await use(locators)
   },
 })
 
