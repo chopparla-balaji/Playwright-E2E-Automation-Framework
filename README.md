@@ -41,11 +41,10 @@ src/
 ```javascript
 // src/pages/login-page.js
 export default function loginPage(page) {
-    return {
-        userName: page.getByRole("textbox", { name: 'user-name' }),
-        password: page.getByRole("textbox", { name: 'password' }),
-        loginButton: page.getByRole("textbox", { name: 'login-button' })
-    }
+    const userName = page.getByPlaceholder('Username')
+    const password = page.getByPlaceholder("Password")
+    const loginButton = page.getByTestId('login-button')
+    return { userName, password, loginButton }
 }
 ```
 
@@ -70,12 +69,13 @@ export { expect } from "@playwright/test"
 ```javascript
 // src/tests/login.spec.js
 import { test, expect } from "../fixtures/page-fixtures"
-import { baseUrl, userName, password } from "../config/config"
+import { userName, password } from "../config/config"
 import { loginPageTitle } from "../config/constants"
 
-test('should login successfully', async ({ page, loginPageLocators }) => {
-  await page.goto(baseUrl)
+test('should login successfully with valid credentials', async ({ page, loginPageLocators }) => {
+  await page.goto('')
   await expect(page).toHaveTitle(loginPageTitle)
+
   await loginPageLocators.userName.fill(userName)
   await loginPageLocators.password.fill(password)
   await loginPageLocators.loginButton.click()
@@ -89,6 +89,6 @@ test('should login successfully', async ({ page, loginPageLocators }) => {
 
 ## Config
 
-- **timeout:** 30s | **actionTimeout:** 10s | **navigationTimeout:** 15s
+- **timeout:** 50s | **actionTimeout:** 10s | **navigationTimeout:** 15s
 - **browsers:** Chromium, Firefox, WebKit
 - **reporter:** HTML
