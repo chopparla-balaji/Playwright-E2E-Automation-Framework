@@ -2,14 +2,13 @@
   "name": "Playwright-E2E-Automation-Framework",
   "version": "1.0.0",
   "description": "End-to-end test automation framework using Playwright & JavaScript | Page Object Model | Cross-browser",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "playwright test",
     "test:debug": "playwright test --debug",
     "test:headed": "playwright test --headed"
   },
   "keywords": [],
-  "author": "",
   "license": "ISC",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
